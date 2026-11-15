@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c0c0b">
+<script>document.documentElement.classList.add("is-loading");setTimeout(function(){document.documentElement.classList.remove("is-loading")},9500);</script>
 <meta name="description" content="CANDY ELITE Ushering Agency — professional, elegant and reliable event ushering services.">
 <title>CANDY ELITE | Ushering Agency</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +24,7 @@
 .btn{position:relative;overflow:hidden;isolation:isolate}
 .btn:after{content:"";position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.38) 48%,transparent 70%);transition:transform .65s ease;z-index:-1}
 @media(hover:hover){.btn:hover:after{transform:translateX(120%)}}
-.brand .crown{display:inline-block;transition:transform .35s ease}
+.brand .crown{display:inline-block;position:relative;transition:transform .35s ease}
 @media(hover:hover){.brand:hover .crown{transform:translateY(-3px) rotate(-7deg)}}
 a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.serif{font-family:"Playfair Display",serif}.container{width:min(1180px,92%);margin:auto}
 header{height:82px;position:sticky;top:0;z-index:20;background:rgba(12,12,11,.96);border-bottom:1px solid rgba(214,166,68,.55);backdrop-filter:blur(12px)}
@@ -43,23 +44,71 @@ section{padding:82px 0}
 .services{background:#171614}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:#22201c;border:1px solid #393126;border-radius:12px;padding:28px;transition:.2s}@media(hover:hover){.card:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 16px 36px rgba(0,0,0,.22)}}.card .symbol{font-size:30px;color:var(--gold)}.card h3{font:600 22px "Playfair Display",serif;margin:15px 0 9px}.card p{color:#c3bdb2;line-height:1.7;font-size:14px;margin:0}
 .gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:210px 210px;gap:14px;margin-top:30px}.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:9px;transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .55s ease}
 @media(hover:hover){.gallery-grid img:hover{transform:scale(1.035);filter:brightness(1.08)}}.gallery-grid img:first-child{grid-row:span 2}
-.booking{background:linear-gradient(110deg,#f8d27c,#d49a32);color:#1b150b;padding:35px 0}.booking-inner{display:grid;grid-template-columns:1fr 2.2fr;gap:30px;align-items:center}.booking h2{font:700 30px "Playfair Display",serif;margin:0 0 5px}.booking p{margin:0}.booking-form{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:10px}.booking-form input,.booking-form select{min-width:0;padding:15px;border:1px solid #e4d6bd;border-radius:7px;background:#fff;color:#29231a}.booking-form button{background:#111;color:#fff;border:0;border-radius:7px;padding:0 20px;font-weight:700;cursor:pointer}
-.testimonials{background:#171614}.quote{font:italic 21px/1.6 "Playfair Display",serif;color:#eee}.quote-by{color:var(--gold2);font-weight:700;margin-top:15px}.cta{background:#211c13;text-align:center}.cta p{color:#d0c8bb;max-width:650px;margin:0 auto 25px;line-height:1.7}
+.booking{background:linear-gradient(110deg,#f8d27c,#d49a32);color:#1b150b;padding:35px 0}.booking-inner{display:grid;grid-template-columns:1fr 2.2fr;gap:30px;align-items:center}.booking h2{font:700 30px "Playfair Display",serif;margin:0 0 5px}.booking p{margin:0}.booking-form{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.booking-form select{grid-column:span 2}.booking-form button{min-height:50px}.booking-form button:disabled{opacity:.7;cursor:wait}.form-status{grid-column:1/-1;margin:2px 0 0;font-size:14px;line-height:1.5;color:#111;font-weight:600}.form-status:empty{display:none}.form-status a{text-decoration:underline}.booking-form input,.booking-form select{min-width:0;padding:15px;border:1px solid #e4d6bd;border-radius:7px;background:#fff;color:#29231a}.booking-form button{background:#111;color:#fff;border:0;border-radius:7px;padding:0 20px;font-weight:700;cursor:pointer}
+.testimonials{background:#171614}.quote{font:italic 21px/1.6 "Playfair Display",serif;color:#eee}.quote-by{color:var(--gold2);font-weight:700;margin-top:15px}.cta{background:#211c13;text-align:center}.cta-contact{margin-top:22px;color:#d0c8bb;font-size:15px;line-height:1.9}.cta-contact a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.cta p{color:#d0c8bb;max-width:650px;margin:0 auto 25px;line-height:1.7}
 footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c1b4}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.footer-brand{color:var(--gold2);font:700 22px "Playfair Display",serif}.footer-note{font:italic 23px "Playfair Display",serif;color:var(--gold)}.copyright{border-top:1px solid #28241d;margin-top:25px;padding-top:18px;font-size:12px;color:#81796d}
 /* ===== Signature hero animation: gold shimmer, spotlight sweep, rising sparkles ===== */
 @keyframes sweep{0%{transform:translateX(-160%) skewX(-18deg)}55%,100%{transform:translateX(520%) skewX(-18deg)}}
 @keyframes rise{0%{transform:translateY(0) scale(.5);opacity:0}15%{opacity:.95}100%{transform:translateY(-75vh) scale(1);opacity:0}}
 @keyframes ring{0%{box-shadow:0 0 0 0 rgba(244,213,138,.55)}70%,100%{box-shadow:0 0 0 14px rgba(244,213,138,0)}}
 @keyframes lineGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes crownGlow{from{text-shadow:0 0 0 rgba(244,213,138,0)}to{text-shadow:0 0 14px rgba(244,213,138,.75)}}
 .hero h1 span{background:linear-gradient(100deg,#c88d25 20%,#ffe9b0 40%,#f4d58a 50%,#c88d25 80%);background-size:200% 100%;background-repeat:repeat-x;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:goldShimmer 4.5s linear infinite}
 .hero:before{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:30%;background:linear-gradient(100deg,transparent,rgba(255,226,150,.17),transparent);pointer-events:none;z-index:0;animation:sweep 8s ease-in-out 1.4s infinite}
 .hero:after{transform-origin:center;animation:lineGrow 1.4s .5s ease-out both}
 .sparkles{position:absolute;inset:0;pointer-events:none;z-index:0}
 .sparkles i{position:absolute;bottom:-12px;border-radius:50%;background:radial-gradient(circle,#fff6d6 0%,#f4d58a 45%,rgba(214,166,68,0) 72%);animation:rise linear infinite;will-change:transform,opacity}
-.brand .crown{animation:crownGlow 2.8s ease-in-out infinite alternate}
 .actions .btn:first-child{animation:ring 2.6s 1.8s infinite}
-@media(prefers-reduced-motion:reduce){.sparkles{display:none}.hero:before{display:none}}
+/* ===== Premium logo + brand experience (logo markup and fonts are unchanged; effects only) ===== */
+@keyframes logoPulse{0%,100%{filter:drop-shadow(0 0 2px rgba(244,213,138,.22))}50%{filter:drop-shadow(0 0 9px rgba(244,213,138,.65))}}
+@keyframes logoSheen{0%,30%{background-position:0% 50%}70%,100%{background-position:100% 50%}}
+@keyframes haloBreath{from{transform:scale(.95)}to{transform:scale(1.05)}}
+@keyframes wave{0%{transform:translate(-50%,-50%) scale(.7);opacity:.65}100%{transform:translate(-50%,-50%) scale(2.2);opacity:0}}
+@keyframes lineRun{from{background-position:-100% 0}to{background-position:200% 0}}
+@keyframes drift{to{transform:translate(18vmax,12vmax) scale(1.15)}}
+@keyframes ldIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes ldBar{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+@keyframes ldFail{to{opacity:0;visibility:hidden}}
+.brand{position:relative;isolation:isolate;filter:drop-shadow(0 0 0 rgba(244,213,138,0));transition:filter .6s ease}
+.brand:before{content:"";position:absolute;inset:-10px -16px;z-index:-1;border-radius:999px;background:radial-gradient(ellipse at 18% 50%,rgba(244,213,138,.26),rgba(214,166,68,.09) 48%,transparent 72%);opacity:.5;transition:opacity .6s ease;animation:haloBreath 4s ease-in-out infinite alternate}
+.brand:after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent) no-repeat;background-size:40% 100%;opacity:.8;animation:lineRun 4.5s ease-in-out infinite}
+.brand:hover,.brand:focus-visible,.brand:active{filter:drop-shadow(0 0 10px rgba(244,213,138,.55))}
+.brand:hover:before,.brand:focus-visible:before,.brand:active:before{opacity:1}
+.brand .crown,.ld-crown{animation:logoPulse 3.2s ease-in-out infinite}
+.brand .crown:before,.brand .crown:after,.ld-crown:before,.ld-crown:after{content:"";position:absolute;left:50%;top:54%;width:100%;height:100%;border:1px solid rgba(244,213,138,.6);border-radius:50%;opacity:0;pointer-events:none;animation:wave 3.6s ease-out infinite}
+.brand .crown:after,.ld-crown:after{animation-delay:1.8s}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+ .brand strong,.footer-brand,.ld-name{background-image:linear-gradient(105deg,#f4d58a 0%,#f4d58a 40%,#fffbea 50%,#f4d58a 60%,#f4d58a 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:logoSheen 6s ease-in-out infinite}
+ .brand strong,.ld-name{animation:logoSheen 6s ease-in-out infinite,logoPulse 3.2s ease-in-out infinite}
+}
+/* Loader */
+#loader{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 42%,#221b0e 0%,var(--ink) 62%);color:var(--gold2);animation:ldFail .01s 9s forwards;transition:opacity .7s ease,visibility 0s .7s}
+#loader.done{opacity:0;visibility:hidden}
+.ld-frame{position:relative;display:flex;flex-direction:column;align-items:center;max-width:92vw;padding:34px 44px 26px;border:1px solid rgba(214,166,68,.42);border-radius:24px;background:rgba(16,14,10,.55);box-shadow:0 0 44px rgba(214,166,68,.09);animation:ldIn .9s ease both}.ld-frame:before{content:"";position:absolute;inset:-10px;border:1px solid rgba(214,166,68,.16);border-radius:32px;pointer-events:none}.ld-logo{display:flex;align-items:center;gap:14px}
+.ld-crown{position:relative;display:inline-block;font-size:44px;line-height:1}
+.ld-name{font:700 clamp(22px,6.5vw,32px) "Playfair Display",serif;letter-spacing:2px;line-height:1.1}
+.ld-sub{font:italic 14px "Playfair Display",serif;color:#e7c77f;margin-top:3px;text-align:center}
+.ld-spin{width:34px;height:34px;margin:22px 0 18px;border:2px solid rgba(214,166,68,.2);border-top-color:var(--gold2);border-radius:50%;animation:ldSpin 1s linear infinite}
+.ld-tag{font:600 11px "DM Sans",sans-serif;letter-spacing:3.5px;color:var(--gold);text-align:center}
+@keyframes ldSpin{to{transform:rotate(360deg)}}
+.is-loading body{overflow:hidden}
+.is-loading .hero,.is-loading .hero:before,.is-loading .hero-content>*,.is-loading .sparkles i{animation-play-state:paused}
+/* Ambient lighting */
+.ambient{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.ambient i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;background:radial-gradient(circle,rgba(214,166,68,.10),transparent 65%);will-change:transform;animation:drift 26s ease-in-out infinite alternate}
+.ambient i:nth-child(1){top:-20vmax;left:-15vmax}
+.ambient i:nth-child(2){bottom:-25vmax;right:-20vmax;background:radial-gradient(circle,rgba(244,213,138,.07),transparent 65%);animation-duration:32s;animation-direction:alternate-reverse}
+/* Navigation underline + active section */
+.navlinks a{position:relative}
+.navlinks a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+.navlinks a.active{color:var(--gold2)}
+@media(hover:hover){.navlinks a:hover:after,.navlinks a.active:after{transform:scaleX(1)}}
+.navlinks a.active:after{transform:scaleX(1)}
+/* Card light follows pointer; button feedback */
+.card{position:relative;overflow:hidden}.card>*{position:relative}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(244,213,138,.14),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+@media(hover:hover){.card:hover:before{opacity:1}.btn:hover{box-shadow:0 8px 26px rgba(214,166,68,.35)}}
+.btn:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){.sparkles,.ambient,.brand:after,.crown:before,.crown:after,.ld-crown:before,.ld-crown:after{display:none}.hero:before{display:none}}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -69,10 +118,10 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
  header{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
  .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:#111;padding:8px 5% 14px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--gold);max-height:calc(100vh - 72px);overflow-y:auto}
  .navlinks a{padding:14px 4px;font-size:15px;border-bottom:1px solid #2a2418}.navlinks a:last-child{border-bottom:0}
- .navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}
+ .navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}.navlinks a:after{display:none}
  .service-grid{grid-template-columns:repeat(3,1fr)}.service-mini:nth-child(3){border-right:0}
  .cards{grid-template-columns:1fr 1fr}
- .booking-inner{grid-template-columns:1fr}.booking-form{grid-template-columns:1fr 1fr}.booking-form input[name=name],.booking-form button{grid-column:1/-1}
+ .booking-inner{grid-template-columns:1fr}.booking-form{grid-template-columns:1fr 1fr}.booking-form input[name=name],.booking-form input[name=phone],.booking-form button{grid-column:1/-1}.booking-form select{grid-column:auto}
  .booking-form input,.booking-form select,.booking-form button{min-height:48px;font-size:16px}
 }
 @media(max-width:650px){
@@ -99,10 +148,13 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
  footer{padding:26px 0 calc(22px + env(safe-area-inset-bottom))}
  .footer-row{align-items:flex-start;flex-direction:column;gap:16px;font-size:14px;line-height:1.6}.footer-note{font-size:19px}.copyright{margin-top:18px;padding-top:14px}
 }
+@media(max-width:650px){.ambient i:nth-child(2){display:none}.ld-frame{padding:26px 22px 22px}.ld-crown{font-size:36px}.ld-logo{gap:10px}.ld-tag{font-size:10px;letter-spacing:2.5px}}
 @media(max-width:400px){.booking-form{grid-template-columns:1fr}.actions .btn{flex-basis:100%}}
 </style>
 </head>
 <body>
+<div id="loader" role="status" aria-label="Loading CANDY ELITE Ushering Agency"><div class="ld-frame"><div class="ld-logo"><span class="ld-crown" aria-hidden="true">♛</span><div><div class="ld-name">CANDY ELITE</div><div class="ld-sub">Ushering Agency</div></div></div><div class="ld-spin" aria-hidden="true"></div><div class="ld-tag">ELEGANCE IN EVERY DETAIL</div></div></div>
+<div class="ambient" aria-hidden="true"><i></i><i></i></div>
 <header>
  <div class="container nav">
   <a class="brand" href="#home"><span class="crown">♛</span><span><strong>CANDY ELITE</strong><small>Ushering Agency</small></span></a>
@@ -121,7 +173,7 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
   <h1>CANDY ELITE <span>Ushering Agency</span></h1>
   <p>Your trusted partner for elegant, professional and reliable event ushers.</p>
   <div class="checks"><span>Professional Staff</span><span>Excellent Service</span><span>Timely &amp; Reliable</span></div>
-  <div class="actions"><a class="btn" href="#booking">▦ &nbsp; Book Now</a><a class="btn btn-outline" href="#contact">WhatsApp Enquiry</a></div>
+  <div class="actions"><a class="btn" href="#booking">▦ &nbsp; Book Now</a><a class="btn btn-outline" href="https://wa.me/2348138963055?text=Hello%20CANDY%20ELITE%20Ushering%20Agency.%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Enquiry</a></div>
  </div></div>
 </section>
 <div class="service-strip"><div class="container service-grid">
@@ -152,23 +204,26 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
 <section class="services" id="gallery"><div class="container"><div class="section-kicker">Moments &amp; Memories</div><h2 class="section-title">Our <span>Gallery</span></h2>
  <div class="gallery-grid">
   <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85" alt="Elegant event reception">
-  <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=85" alt="Beautifully arranged event venue">
-  <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=700&q=85" alt="Celebration venue">
+  <img loading="lazy" decoding="async" src="gallery-1.jpg" width="900" height="720" style="object-position:40% 0%" alt="CANDY ELITE ushers in black dresses, red caps and white scarves at an outdoor event">
+  <img loading="lazy" decoding="async" src="gallery-2.jpg" width="900" height="667" style="object-position:50% 20%" alt="Team of seven CANDY ELITE ushers in red and white uniforms at a venue entrance">
   <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=700&q=85" alt="Wedding table setting">
-  <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=700&q=85" alt="Event gathering">
+  <img loading="lazy" decoding="async" src="gallery-3.jpg" width="900" height="666" style="object-position:50% 35%" alt="Team of seven ushers in black vests and red ties at an outdoor event">
  </div></div></section>
 <section class="testimonials"><div class="container" style="max-width:820px;text-align:center"><div class="section-kicker">Kind Words</div><h2 class="section-title">What Our <span>Clients Say</span></h2><p class="quote">“Professional, courteous and attentive service makes all the difference. CANDY ELITE is committed to making every event experience exceptional.”</p><div class="quote-by">— Your experience could be featured here</div><p style="font-size:12px;color:#8f877b">Replace this sample testimonial with a genuine client review.</p></div></section>
 <section class="booking" id="booking"><div class="container booking-inner"><div><h2>Book Our Ushers Today!</h2><p>Make your event exceptional with CANDY ELITE.</p></div>
  <form class="booking-form" id="bookingForm">
   <input name="name" placeholder="Your name" aria-label="Your name" required>
+  <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone / WhatsApp number" aria-label="Your phone or WhatsApp number" required>
   <input name="date" type="date" aria-label="Event date" required>
   <select name="event" aria-label="Event type" required><option value="">Event type</option><option>Wedding</option><option>Corporate event</option><option>Birthday party</option><option>VIP / Red carpet</option><option>Exhibition / Launch</option><option>Other</option></select>
+  <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
   <button type="submit">Send Booking Request →</button>
+  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
  </form>
 </div></section>
-<section class="cta" id="contact"><div class="container"><div class="section-kicker">Let's Make It Memorable</div><h2 class="section-title">Your Event Deserves <span>Elite Service</span></h2><p>Get in touch with CANDY ELITE Ushering Agency to discuss your event, staffing needs and preferred service package.</p><a class="btn" href="#booking">Book Our Ushers</a></div></section>
+<section class="cta" id="contact"><div class="container"><div class="section-kicker">Let's Make It Memorable</div><h2 class="section-title">Your Event Deserves <span>Elite Service</span></h2><p>Get in touch with CANDY ELITE Ushering Agency to discuss your event, staffing needs and preferred service package.</p><a class="btn" href="#booking">Book Our Ushers</a><div class="cta-contact">Call or WhatsApp: <a href="tel:+2348138963055">+2348138963055</a><span> · </span>Email: <a href="mailto:preciouschukwuma115@gmail.com">preciouschukwuma115@gmail.com</a></div></div></section>
 </main>
-<footer><div class="container"><div class="footer-row"><div><div class="footer-brand">♛ CANDY ELITE</div><div>Ushering Agency</div></div><div><strong>Contact Us</strong><br>Phone: Add your business number<br>Email: Add your business email</div><div><strong>Service Area</strong><br>Based in Nigeria<br>Ask us about event locations</div><div class="footer-note">Elegance in Every Detail</div></div><div class="copyright">© <span id="year"></span> CANDY ELITE Ushering Agency. All rights reserved.</div></div></footer>
+<footer><div class="container"><div class="footer-row"><div><div class="footer-brand">♛ CANDY ELITE</div><div>Ushering Agency</div></div><div><strong>Contact Us</strong><br>Phone: <a href="tel:+2348138963055">+2348138963055</a><br>Email: <a href="mailto:preciouschukwuma115@gmail.com">preciouschukwuma115@gmail.com</a></div><div><strong>Service Area</strong><br>Based in Nigeria<br>Address: 21 Bank Avenue, CBN Trans Ekulu, Enugu</div><div class="footer-note">Elegance in Every Detail</div></div><div class="copyright">© <span id="year"></span> CANDY ELITE Ushering Agency. All rights reserved.</div></div></footer>
 <script>
 // Progressive reveal animations: content remains visible if motion APIs are unavailable.
 document.documentElement.classList.add('has-motion');
@@ -189,6 +244,36 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 } else {
   revealTargets.forEach(el => el.classList.add('is-visible'));
 }
+
+// Loader: logo shows until the page is ready (shown for at least 5 seconds), with safety timeouts
+(function(){
+ const root=document.documentElement,loader=document.getElementById('loader'),t0=performance.now();
+ const MIN=window.matchMedia('(prefers-reduced-motion: reduce)').matches?1000:5000;
+ let done=false;
+ function finish(){if(done)return;done=true;root.classList.remove('is-loading');if(loader){loader.classList.add('done');setTimeout(function(){loader.remove()},900);}}
+ function ready(){setTimeout(finish,Math.max(0,MIN-(performance.now()-t0)));}
+ if(document.readyState==='complete')ready();else window.addEventListener('load',ready);
+ setTimeout(finish,8000);
+})();
+// Highlight the nav link of the section currently on screen
+(function(){
+ if(!('IntersectionObserver' in window))return;
+ const links=[...document.querySelectorAll('.navlinks a[href^="#"]')],map=new Map();
+ links.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)map.set(t,a);});
+ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));map.get(e.target).classList.add('active');}});},{rootMargin:'-45% 0px -50% 0px'});
+ map.forEach((a,t)=>io.observe(t));
+})();
+// Soft light that follows the pointer on service cards (mouse devices only)
+(function(){
+ const grid=document.querySelector('.cards');
+ if(!grid||!window.matchMedia('(hover: hover)').matches)return;
+ grid.addEventListener('pointermove',function(e){
+  const c=e.target.closest('.card');if(!c)return;
+  const r=c.getBoundingClientRect();
+  c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');
+ },{passive:true});
+})();
+document.addEventListener('touchstart',function(){},{passive:true}); // lets :active glow work on iPhones
 
 // Hero sparkles (skipped for people who prefer reduced motion)
 (function(){
@@ -211,15 +296,30 @@ document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
 document.getElementById('year').textContent=new Date().getFullYear();
 
-// IMPORTANT: Replace this with CANDY ELITE's WhatsApp number, including country code,
-// digits only (example format for Nigeria: 2348012345678).
-const WHATSAPP_NUMBER = "2340000000000";
+// Booking: opens WhatsApp with the request AND emails it to the agency automatically.
+// Email is delivered by the free FormSubmit service (no mail app opens, nothing for the visitor to set up).
+const WHATSAPP_NUMBER = "2348138963055";
+const BOOKING_EMAIL = "preciouschukwuma115@gmail.com";
 document.getElementById('bookingForm').addEventListener('submit',function(e){
  e.preventDefault();
- const data=new FormData(this);
- const message=`Hello CANDY ELITE Ushering Agency. I would like to make a booking.%0AName: ${encodeURIComponent(data.get('name'))}%0AEvent date: ${encodeURIComponent(data.get('date'))}%0AEvent type: ${encodeURIComponent(data.get('event'))}%0APlease contact me with your packages and availability.`;
- if(WHATSAPP_NUMBER==="2340000000000"){alert("Please add CANDY ELITE's WhatsApp number in the website code before accepting bookings.");return;}
- window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,'_blank','noopener');
+ const form=this, btn=form.querySelector('button[type=submit]'), status=document.getElementById('formStatus');
+ const d=new FormData(form);
+ if(d.get('_honey'))return; // spam trap
+ const v={name:d.get('name'),phone:d.get('phone'),date:d.get('date'),event:d.get('event')};
+ const text=`Hello CANDY ELITE Ushering Agency. I would like to make a booking.\nName: ${v.name}\nPhone: ${v.phone}\nEvent date: ${v.date}\nEvent type: ${v.event}\nPlease contact me with your packages and availability.`;
+ const waUrl=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+ // Open WhatsApp first, straight from the tap, so phone browsers don't block it
+ const win=window.open(waUrl,'_blank','noopener');
+ const label=btn.textContent; btn.disabled=true; btn.textContent='Sending…'; status.textContent='';
+ function note(msg){status.textContent=msg;if(!win){const a=document.createElement('a');a.href=waUrl;a.target='_blank';a.rel='noopener';a.textContent=' Tap here to open WhatsApp.';status.appendChild(a);}}
+ fetch(`https://formsubmit.co/ajax/${BOOKING_EMAIL}`,{
+  method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+  body:JSON.stringify({_subject:`New booking request from ${v.name}`,_template:'table',_captcha:'false',Name:v.name,Phone:v.phone,'Event date':v.date,'Event type':v.event})
+ }).then(r=>r.json()).then(j=>{
+  if(j&&(j.success===true||j.success==='true')){note('Thank you! Your booking request has been emailed to us and WhatsApp is open so you can send it there too.');form.reset();}
+  else throw new Error('email failed');
+ }).catch(()=>{note('WhatsApp is open with your request. The email could not be sent, so please also call +2348138963055.');})
+ .finally(()=>{btn.disabled=false;btn.textContent=label;});
 });
 </script>
 </body>
