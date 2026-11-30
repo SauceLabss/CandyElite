@@ -163,6 +163,47 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
 .install button{font:inherit;cursor:pointer;border:0}
 .install .go{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;border-radius:999px;padding:8px 14px;white-space:nowrap}
 .install .x{background:none;color:#bcb6aa;font-size:18px;line-height:1;padding:4px 6px}
+/* Pricing & booking */
+.pb-sub{color:var(--muted);max-width:660px;margin:0 0 26px;line-height:1.65}
+.pb-events{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pb-ev{position:relative;text-align:left;padding:16px 16px 14px;border-radius:12px;background:#22201c;border:1px solid #393126;color:#fff;font:inherit;cursor:pointer;transition:border-color .25s,box-shadow .25s,transform .25s,background .25s}
+.pb-ev b{display:block;font:600 17px "Playfair Display",serif;margin:0 22px 6px 0}
+.pb-ev span{display:block;color:var(--gold2);font-weight:700;font-size:15px}
+.pb-ev small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.pb-ev[aria-pressed=true]{border-color:var(--gold);background:#2a251b;box-shadow:0 0 0 1px var(--gold),0 10px 30px rgba(214,166,68,.18)}
+.pb-ev[aria-pressed=true]:after{content:"✓";position:absolute;top:10px;right:10px;width:20px;height:20px;border-radius:50%;background:var(--gold2);color:#111;font:700 12px/20px "DM Sans",sans-serif;text-align:center}
+@media(hover:hover){.pb-ev:hover{border-color:var(--gold);transform:translateY(-3px)}}
+.pb-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin-top:22px;align-items:start}
+.pb-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pb-fields .full{grid-column:1/-1}
+.pb-fields>div{min-width:0}
+.pb-fields label{display:block;font-size:12px;letter-spacing:.4px;color:var(--muted);margin-bottom:5px;font-weight:600}
+.pb-fields input:not([type=checkbox]),.pb-fields textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid #393126;border-radius:8px;background:#11100e;color:#fff;font:inherit;font-size:16px;color-scheme:dark}
+.pb-fields textarea{min-height:84px;resize:vertical}
+.pb-fields input:focus,.pb-fields textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.pb-fields .pb-step{display:flex;border:1px solid #393126;border-radius:8px;overflow:hidden;background:#11100e}
+.pb-fields .pb-step input{border:0;border-radius:0;text-align:center;min-width:0;-moz-appearance:textfield;appearance:textfield}
+.pb-fields .pb-step input::-webkit-outer-spin-button,.pb-fields .pb-step input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.pb-step button{flex:0 0 48px;border:0;background:#22201c;color:var(--gold2);font-size:22px;cursor:pointer}
+.pb-step button:active{background:#2f2819}
+.pb-fields label.pb-check{display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0;border:1px solid #393126;border-radius:8px;background:#11100e;color:#e7dcc4;font-size:14px;letter-spacing:0;font-weight:500;cursor:pointer}
+.pb-check input{width:20px;height:20px;flex:0 0 20px;accent-color:var(--gold);margin:0}
+.pb-sum{position:sticky;top:96px;background:#1d1a14;border:1px solid var(--gold);border-radius:14px;padding:22px;box-shadow:0 0 40px rgba(214,166,68,.08)}
+.pb-sum h3{margin:0 0 8px;font:600 22px "Playfair Display",serif;color:var(--gold2)}
+.pb-row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #2f2819;font-size:14px;color:#d8d0c2}
+.pb-row span:last-child{text-align:right;color:#fff;font-weight:600}
+.pb-empty{color:var(--muted);font-size:14px;padding:8px 0}
+.pb-total{font:700 26px "Playfair Display",serif;color:var(--gold2);margin:14px 0 2px;overflow-wrap:anywhere}
+.pb-dep{color:var(--muted);font-size:13px;min-height:18px;margin-bottom:16px}
+.pb-send{width:100%;min-height:50px;font-size:16px}
+.pb-send:disabled{opacity:.7;cursor:wait}
+.pb .form-status{color:var(--gold2);margin:12px 0 0}
+.pb-terms{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:12.5px;line-height:1.7}
+@media(max-width:1180px){.navlinks{gap:16px}}
+@media(max-width:1040px){.nav>.btn{display:none}}
+@media(max-width:900px){.pb-events{grid-template-columns:repeat(2,1fr)}.pb-grid{grid-template-columns:1fr}.pb-sum{position:static}}
+@media(max-width:650px){.pb-events{gap:8px}.pb-ev{padding:12px}.pb-ev b{font-size:15px}.pb-ev span{font-size:14px}.pb-sub{margin-bottom:18px;font-size:15px}.pb-grid{margin-top:16px;gap:16px}.pb-sum{padding:18px}}
+@media(max-width:400px){.pb-fields{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -172,7 +213,7 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
  <div class="container nav">
   <a class="brand" href="#home"><span class="crown">♛</span><span><strong>CANDY ELITE</strong><small>Ushering Agency</small></span></a>
   <nav class="navlinks" id="navlinks">
-   <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#ushers">Our Ushers</a><a href="#gallery">Gallery</a><a href="#booking">Book Us</a><a href="#contact">Contact</a>
+   <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#ushers">Our Ushers</a><a href="#gallery">Gallery</a><a href="#booking">Pricing &amp; Booking</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn" href="#booking">▦ &nbsp; Book Our Ushers</a>
   <button class="menu" id="menu" aria-label="Open navigation">☰</button>
@@ -223,15 +264,34 @@ footer{background:#080807;border-top:1px solid #44351b;padding:35px 0;color:#c9c
   <img loading="lazy" decoding="async" src="gallery-3.jpg" width="900" height="666" style="object-position:50% 35%" alt="Team of seven ushers in black vests and red ties at an outdoor event">
  </div></div></section>
 <section class="testimonials"><div class="container" style="max-width:820px;text-align:center"><div class="section-kicker">Kind Words</div><h2 class="section-title">What Our <span>Clients Say</span></h2><p class="quote">“Candy Elite Ushers did an amazing job at our wedding! Their team was professional, well-organized, friendly, and attentive. They made everything run smoothly and added a special touch to our big day. Highly recommended!”</p><div class="quote-by">— Esther</div></div></section>
-<section class="booking" id="booking"><div class="container booking-inner"><div><h2>Book Our Ushers Today!</h2><p>Make your event exceptional with CANDY ELITE.</p></div>
- <form class="booking-form" id="bookingForm">
-  <input name="name" placeholder="Your name" aria-label="Your name" required>
-  <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone / WhatsApp number" aria-label="Your phone or WhatsApp number" required>
-  <input name="date" type="date" aria-label="Event date" required>
-  <select name="event" aria-label="Event type" required><option value="">Event type</option><option>Wedding</option><option>Corporate event</option><option>Birthday party</option><option>VIP / Red carpet</option><option>Exhibition / Launch</option><option>Other</option></select>
-  <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-  <button type="submit">Send Booking Request →</button>
-  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+<section class="services pb" id="booking"><div class="container">
+ <div class="section-kicker">Pricing &amp; Booking</div>
+ <h2 class="section-title">Professional Service, <span>Transparent Rates</span></h2>
+ <p class="pb-sub">Our rates are quoted per usher, per day, within Enugu town, and are open to slight adjustment depending on your event and team size. Select your event, choose the number of ushers and send your request. We will confirm availability and your final price on WhatsApp.</p>
+ <form id="bookingForm" novalidate>
+  <div class="pb-events" id="pbEvents" role="group" aria-label="Choose your event"></div>
+  <div class="pb-grid">
+   <div class="pb-fields">
+    <div class="full"><label for="pbName">Your name</label><input id="pbName" name="name" autocomplete="name" required></div>
+    <div><label for="pbPhone">Phone / WhatsApp number</label><input id="pbPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+    <div><label for="pbDate">Event date</label><input id="pbDate" name="date" type="date" required></div>
+    <div><label for="pbUshers">Number of ushers (minimum 5)</label><div class="pb-step"><button type="button" data-step="pbUshers" data-d="-1" aria-label="Fewer ushers">−</button><input id="pbUshers" name="ushers" type="number" inputmode="numeric" min="5" max="500" value="5" required><button type="button" data-step="pbUshers" data-d="1" aria-label="More ushers">+</button></div></div>
+    <div><label for="pbDays">Number of days</label><div class="pb-step"><button type="button" data-step="pbDays" data-d="-1" aria-label="Fewer days">−</button><input id="pbDays" name="days" type="number" inputmode="numeric" min="1" max="14" value="1" required><button type="button" data-step="pbDays" data-d="1" aria-label="More days">+</button></div></div>
+    <div class="full" id="otherWrap" hidden><label for="otherType">Tell us about your event</label><input id="otherType" name="otherType" placeholder="e.g. exhibition, product launch"></div>
+    <label class="pb-check full"><input type="checkbox" id="pbOutside" name="outside"><span>Event is outside Enugu town (+₦30,000)</span></label>
+    <div class="full"><label for="pbNotes">Venue and other details (optional)</label><textarea id="pbNotes" name="notes"></textarea></div>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+   </div>
+   <aside class="pb-sum">
+    <h3>Your estimate</h3>
+    <div id="pbRows"></div>
+    <div class="pb-total" id="pbTotal" aria-live="polite">—</div>
+    <div class="pb-dep" id="pbDep"></div>
+    <button class="btn pb-send" id="pbSend" type="submit">Send Booking Request →</button>
+    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    <ul class="pb-terms"><li>50% deposit confirms your booking. Balance before the event day.</li><li>Minimum booking: 5 ushers.</li><li>Outfit is paid by the client separately.</li><li>This is an estimate. Rates are slightly negotiable, and we confirm your final price on WhatsApp.</li></ul>
+   </aside>
+  </div>
  </form>
 </div></section>
 <section class="cta" id="contact"><div class="container"><div class="section-kicker">Let's Make It Memorable</div><h2 class="section-title">Your Event Deserves <span>Elite Service</span></h2><p>Get in touch with CANDY ELITE Ushering Agency to discuss your event, staffing needs and preferred service package.</p><a class="btn" href="#booking">Book Our Ushers</a><div class="cta-contact">Call or WhatsApp: <a href="tel:+2348138963055">+2348138963055</a><span> · </span>Email: <a href="mailto:preciouschukwuma115@gmail.com">preciouschukwuma115@gmail.com</a></div></div></section>
@@ -310,31 +370,105 @@ document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
 document.getElementById('year').textContent=new Date().getFullYear();
 
-// Booking: opens WhatsApp with the request AND emails it to the agency automatically.
-// Email is delivered by the free FormSubmit service (no mail app opens, nothing for the visitor to set up).
+// ===== Pricing & booking =====
+// PRICES: if your rates change, edit the numbers here (naira, per usher, per day, inside Enugu town).
+const EVENTS = [
+  { name: 'Birthday Party', low: 12000, high: 15000 },
+  { name: 'Wedding Anniversary', low: 12000, high: 15000 },
+  { name: 'Church / Conference', low: 10000, high: 12000 },
+  { name: 'Wedding', low: 15000, high: 18000 },
+  { name: 'Traditional Marriage', low: 15000, high: 18000 },
+  { name: 'Burial / Funeral', low: 15000, high: 20000 },
+  { name: 'Red Carpet / Corporate', low: 18000, high: 25000 },
+  { name: 'Other (e.g. Exhibition)', custom: true }
+];
+const TRANSPORT_FEE = 30000;   // added when the event is outside Enugu town
+const MIN_USHERS = 5, MAX_USHERS = 500, MAX_DAYS = 14;
 const WHATSAPP_NUMBER = "2348138963055";
 const BOOKING_EMAIL = "preciouschukwuma115@gmail.com";
-document.getElementById('bookingForm').addEventListener('submit',function(e){
- e.preventDefault();
- const form=this, btn=form.querySelector('button[type=submit]'), status=document.getElementById('formStatus');
- const d=new FormData(form);
- if(d.get('_honey'))return; // spam trap
- const v={name:d.get('name'),phone:d.get('phone'),date:d.get('date'),event:d.get('event')};
- const text=`Hello CANDY ELITE Ushering Agency. I would like to make a booking.\nName: ${v.name}\nPhone: ${v.phone}\nEvent date: ${v.date}\nEvent type: ${v.event}\nPlease contact me with your packages and availability.`;
- const waUrl=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
- // Open WhatsApp first, straight from the tap, so phone browsers don't block it
- const win=window.open(waUrl,'_blank','noopener');
- const label=btn.textContent; btn.disabled=true; btn.textContent='Sending…'; status.textContent='';
- function note(msg){status.textContent=msg;if(!win){const a=document.createElement('a');a.href=waUrl;a.target='_blank';a.rel='noopener';a.textContent=' Tap here to open WhatsApp.';status.appendChild(a);}}
- fetch(`https://formsubmit.co/ajax/${BOOKING_EMAIL}`,{
-  method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-  body:JSON.stringify({_subject:`New booking request from ${v.name}`,_template:'table',_captcha:'false',Name:v.name,Phone:v.phone,'Event date':v.date,'Event type':v.event})
- }).then(r=>r.json()).then(j=>{
-  if(j&&(j.success===true||j.success==='true')){note('Thank you! Your booking request has been emailed to us and WhatsApp is open so you can send it there too.');form.reset();}
-  else throw new Error('email failed');
- }).catch(()=>{note('WhatsApp is open with your request. The email could not be sent, so please also call +2348138963055.');})
- .finally(()=>{btn.disabled=false;btn.textContent=label;});
-});
+(function(){
+ const form=document.getElementById('bookingForm'); if(!form)return;
+ const $=function(id){return document.getElementById(id);};
+ const naira=function(n){return '₦'+Math.round(n).toLocaleString('en-US');};
+ const range=function(a,b){return a===b?naira(a):naira(a)+' – '+naira(b);};
+ const clamp=function(v,mn,mx){return Math.min(mx,Math.max(mn,Math.round(+v)||mn));};
+ const wrap=$('pbEvents'); let ev=null, est=null;
+ try{$('pbDate').min=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);}catch(e){}
+
+ EVENTS.forEach(function(e){
+  const b=document.createElement('button'); b.type='button'; b.className='pb-ev'; b.setAttribute('aria-pressed','false');
+  b.innerHTML='<b></b><span></span><small></small>';
+  b.children[0].textContent=e.name;
+  b.children[1].textContent=e.custom?'Custom quote':range(e.low,e.high);
+  b.children[2].textContent=e.custom?'We reply with a price':'per usher / day';
+  b.addEventListener('click',function(){
+   ev=e; wrap.querySelectorAll('.pb-ev').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+   $('otherWrap').hidden=!e.custom; $('otherType').required=!!e.custom; calc();
+  });
+  wrap.appendChild(b);
+ });
+
+ [['pbUshers',MIN_USHERS,MAX_USHERS],['pbDays',1,MAX_DAYS]].forEach(function(c){
+  const i=$(c[0]);
+  document.querySelectorAll('[data-step="'+c[0]+'"]').forEach(function(b){b.addEventListener('click',function(){i.value=clamp((+i.value||c[1])+(+b.dataset.d),c[1],c[2]);calc();});});
+  i.addEventListener('input',calc);
+  i.addEventListener('change',function(){i.value=clamp(i.value,c[1],c[2]);calc();});
+ });
+ $('pbOutside').addEventListener('change',calc);
+
+ function calc(){
+  const rows=$('pbRows');
+  if(!ev){rows.innerHTML='<div class="pb-empty">Choose an event above to see your estimate.</div>';$('pbTotal').textContent='—';$('pbDep').textContent='';est=null;return;}
+  const n=clamp($('pbUshers').value,MIN_USHERS,MAX_USHERS), d=clamp($('pbDays').value,1,MAX_DAYS);
+  const out=$('pbOutside').checked, extras=out?TRANSPORT_FEE:0;
+  const dl=d+(d>1?' days':' day'), list=[['Event',ev.name]];
+  let low=0, high=0;
+  if(ev.custom){list.push(['Ushers',n+' × '+dl]);}
+  else{low=n*d*ev.low+extras; high=n*d*ev.high+extras; list.push(['Ushers ('+n+' × '+dl+')',range(n*d*ev.low,n*d*ev.high)]);}
+  if(out)list.push(['Transport outside Enugu',naira(TRANSPORT_FEE)]);
+  rows.innerHTML=list.map(function(r){return '<div class="pb-row"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join('');
+  $('pbTotal').textContent=ev.custom?'Custom quote':range(low,high);
+  $('pbDep').textContent=ev.custom?'We will reply with a price for your event.':'50% deposit to confirm: '+range(low/2,high/2);
+  est={n:n,d:d,out:out,text:ev.custom?'Custom quote requested':range(low,high)+' (50% deposit: '+range(low/2,high/2)+')'};
+ }
+ calc();
+
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  const status=$('formStatus'), btn=$('pbSend'), data=new FormData(form);
+  if(data.get('_honey'))return; // spam trap
+  if(!ev){status.textContent='Please choose your event type above.';wrap.scrollIntoView({behavior:'smooth',block:'center'});return;}
+  if(!form.checkValidity()){form.reportValidity();return;}
+  $('pbUshers').value=est.n; $('pbDays').value=est.d;
+  const v={
+   name:data.get('name'), phone:data.get('phone'), date:data.get('date'),
+   event:ev.custom?'Other – '+(data.get('otherType')||'not specified'):ev.name,
+   ushers:est.n, days:est.d, outside:est.out?'Yes':'No',
+   total:est.text, notes:(data.get('notes')||'').trim()||'None'
+  };
+  const text='Hello CANDY ELITE Ushering Agency. I would like to make a booking.\n'+
+   'Name: '+v.name+'\nPhone: '+v.phone+'\nEvent: '+v.event+'\nEvent date: '+v.date+'\n'+
+   'Ushers: '+v.ushers+'\nDays: '+v.days+'\nOutside Enugu town: '+v.outside+'\n'+
+   'Estimated total: '+v.total+'\nDetails: '+v.notes+'\nPlease confirm availability and the final price.';
+  const waUrl='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
+  // Open WhatsApp first, straight from the tap, so phone browsers don't block it
+  const win=window.open(waUrl,'_blank','noopener');
+  const label=btn.textContent; btn.disabled=true; btn.textContent='Sending…'; status.textContent='';
+  function note(msg){status.textContent=msg;if(!win){const a=document.createElement('a');a.href=waUrl;a.target='_blank';a.rel='noopener';a.textContent=' Tap here to open WhatsApp.';status.appendChild(a);}}
+  fetch('https://formsubmit.co/ajax/'+BOOKING_EMAIL,{
+   method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+   body:JSON.stringify({_subject:'New booking request from '+v.name,_template:'table',_captcha:'false',
+    'Name':v.name,'Phone':v.phone,'Event':v.event,'Event date':v.date,'Ushers':v.ushers,'Days':v.days,
+    'Outside Enugu town':v.outside,'Estimated total':v.total,'Details':v.notes})
+  }).then(function(r){return r.json();}).then(function(j){
+   if(j&&(j.success===true||j.success==='true')){
+    note('Thank you! Your booking request has been emailed to us and WhatsApp is open so you can send it there too.');
+    form.reset(); ev=null; wrap.querySelectorAll('.pb-ev').forEach(function(x){x.setAttribute('aria-pressed','false');}); $('otherWrap').hidden=true; $('otherType').required=false; calc();
+   } else throw new Error('email failed');
+  }).catch(function(){note('WhatsApp is open with your request. The email could not be sent, so please also call +2348138963055.');})
+  .finally(function(){btn.disabled=false;btn.textContent=label;});
+ });
+})();
 
 // Installable app: offline support + "Install" prompt
 (function(){
