@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "target": "candyelite",
     "public": ".",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "README.md"],
     "headers": [
