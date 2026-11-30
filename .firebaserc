@@ -1,0 +1,10 @@
+{
+  "projects": { "default": "candyelite-3f1c0" },
+  "targets": {
+    "candyelite-3f1c0": {
+      "hosting": {
+        "candyelite": ["candyelite"]
+      }
+    }
+  }
+}
